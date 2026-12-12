@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Facebook Ads Media Buyer — набор в команду</title>
 <meta name="claude:search" content="Тёмный лендинг набора байеров Facebook Ads: условия, этапы отбора, требования, FAQ и анкета, которая собирает готовое сообщение для Telegram. Синий неон на чёрном, одна страница. Также: вакансия, recruiting landing page, media buyer hiring.">
 <meta name="description" content="Набор байеров Facebook Ads. Схемный трафик. Офис 5/2. Высокий доход.">
@@ -25,6 +25,8 @@ h1 span{background:linear-gradient(90deg,var(--blue),var(--blue2));-webkit-backg
 .sub b{color:var(--text);font-weight:600}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;border:0;border-radius:14px;padding:16px 26px;font-size:17px;cursor:pointer;transition:.2s;box-shadow:0 8px 30px rgba(37,99,255,.45);margin-top:28px}
 .btn:hover{transform:translateY(-2px);background:#3a73ff}
+.btn.ghost{background:transparent;border:1px solid #2a3a63;box-shadow:none;color:var(--text)}
+.btn.ghost:hover{border-color:var(--blue);background:rgba(37,99,255,.1)}
 .logo{justify-self:center;width:min(300px,70vw);aspect-ratio:1;border-radius:28%;background:linear-gradient(145deg,#3a73ff,#0a2bb0);display:grid;place-items:center;box-shadow:0 30px 80px rgba(37,99,255,.55),inset 0 0 0 2px rgba(255,255,255,.18);transform:rotate(-6deg);animation:fl 5s ease-in-out infinite}
 .logo svg{width:52%;fill:#fff}
 @keyframes fl{50%{transform:rotate(-3deg) translateY(-12px)}}
@@ -67,6 +69,30 @@ footer a{color:var(--blue2);text-decoration:none}
 .marq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;margin-bottom:70px;padding:14px 0;background:rgba(37,99,255,.05)}
 .marq div{display:inline-block;animation:m 25s linear infinite;letter-spacing:.3em;font-size:13px;color:var(--mute);text-transform:uppercase}
 @keyframes m{to{transform:translateX(-50%)}}
+@media(max-width:600px){
+.wrap{padding:0 16px}
+nav{padding:16px 0;flex-direction:column;align-items:flex-start;gap:6px}
+.hero{padding:6px 0 40px;gap:18px}
+.logo{width:120px;border-radius:30%}
+h1{font-size:clamp(38px,12vw,54px);margin:14px 0}
+.sub{font-size:18px}
+.btn{width:100%;justify-content:center;padding:17px 20px;margin-top:22px}
+.chips{gap:10px;margin-bottom:44px}
+.chip{padding:16px 18px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.chip .n{font-size:22px}
+.chip p{margin:0}
+.marq{margin-bottom:44px}
+section{margin-bottom:52px}
+h2{margin-bottom:20px}
+.grid{grid-template-columns:1fr}
+.card{padding:20px}
+.step{padding:16px;gap:14px}
+.step:before{width:38px;height:38px;font-size:17px;border-radius:10px}
+ul.req li{padding:14px 14px 14px 42px;font-size:15px}
+ul.req li:before{left:14px}
+.formbox{padding:20px 16px;border-radius:20px}
+footer{padding:24px 0 calc(40px + env(safe-area-inset-bottom))}
+}
 @media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:10px}.logo{order:-1;width:170px}.chips{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
 </style>
 </head>
@@ -92,17 +118,29 @@ footer a{color:var(--blue2);text-decoration:none}
   <div class="chips">
     <div class="chip"><div class="n">от 1 года</div><p>опыт: запуск, оптимизация, масштаб</p></div>
     <div class="chip"><div class="n">Большие бюджеты</div><p>свобода решений и рост</p></div>
-    <div class="chip"><div class="n">Качественный лид</div><p>минимальная стоимость</p></div>
+    
+    <div class="chip"><div class="n">Стабильные выплаты</div><p>выплаты каждые 2 недели</p></div>
   </div>
 
   <div class="marq"><div>People · Strategy · Traffic · Profit &nbsp;&nbsp;·&nbsp;&nbsp; People · Strategy · Traffic · Profit &nbsp;&nbsp;·&nbsp;&nbsp; People · Strategy · Traffic · Profit &nbsp;&nbsp;·&nbsp;&nbsp; People · Strategy · Traffic · Profit &nbsp;&nbsp;·&nbsp;&nbsp; People · Strategy · Traffic · Profit &nbsp;&nbsp;·&nbsp;&nbsp; People · Strategy · Traffic · Profit &nbsp;&nbsp;·&nbsp;&nbsp;</div></div>
+
+  <section id="arbitrage">
+    <h2>Арбитраж <em>трафика</em></h2>
+    <p class="sub" style="max-width:720px;margin-bottom:24px">Покупаем трафик в Facebook Ads и направляем его на офферы партнёрок. Платит рекламодатель за целевое действие. <b>Профит = доход с офферов минус расход на рекламу.</b></p>
+    <div class="grid">
+      <div class="card"><h3>Как зарабатываем</h3><p>Берём оффер, заливаем трафик, получаем выплату за лиды или депозиты. Зарабатываем на разнице между ценой трафика и выплатой.</p></div>
+      <div class="card"><h3>Что делаешь</h3><p>Готовишь креативы и связки, запускаешь кампании, оптимизируешь, считаешь ROI и масштабируешь то, что в плюсе.</p></div>
+      <div class="card"><h3>Вертикали</h3><p>Гемблинг. Гео — весь мир, кроме СНГ. Казахстан, Узбекистан, Кыргызстан и другие страны СНГ не льём.</p></div>
+      
+    </div>
+  </section>
 
   <section id="terms">
     <h2>Условия <em>и доход</em></h2>
     <div class="grid">
       <div class="card"><div class="ic">💸</div><h3>После теста: 60/40</h3><p>После тестового периода работаем в формате 60/40: 40% профита твои, 60% компании. Дальше рост: показываешь результат — растёт твоя доля.</p></div>
       <div class="card"><div class="ic">🏢</div><h3>Офис 5/2</h3><p>Работа в офисе, пять дней в неделю, два выходных. Команда рядом, вопросы решаем сразу.</p></div>
-      <div class="card"><div class="ic">🌐</div><h3>Гео: весь мир, кроме СНГ</h3><p>Работаем по всему миру. Страны СНГ не берём.</p></div>
+      
       <div class="card"><div class="ic">📈</div><h3>Большие бюджеты</h3><p>Свобода решений. Показываешь результат — получаешь больше бюджета.</p></div>
       <div class="card"><div class="ic">🤝</div><h3>Команда и поддержка</h3><p>Связки, разборы, помощь тимлида. Не остаёшься один на один с банами и минусами.</p></div>
     </div>
@@ -111,7 +149,7 @@ footer a{color:var(--blue2);text-decoration:none}
   <section>
     <h2>Как <em>попасть в команду</em></h2>
     <div class="steps">
-      <div class="step"><div><h3>Заявка</h3><p>Заполняешь форму ниже. Заявка сразу уходит мне в Telegram.</p></div></div>
+      <div class="step"><div><h3>Заявка</h3><p>Заполняешь форму ниже.</p></div></div>
       <div class="step"><div><h3>Тест</h3><p>Короткий разговор и тестовое: как запускаешь, оптимизируешь и считаешь связку.</p></div></div>
       <div class="step"><div><h3>Старт</h3><p>Заходишь в команду, получаешь доступы и запускаешь первые связки.</p></div></div>
     </div>
@@ -125,6 +163,7 @@ footer a{color:var(--blue2);text-decoration:none}
       <li>Умеешь работать с аккаунтами, банами и обходом ограничений</li>
       <li>Нацелен на результат и готов работать с большими бюджетами</li>
       <li>Дисциплина и готовность работать в офисе 5/2</li>
+      <li>Нет опыта — ничего страшного, всему обучим</li>
     </ul>
   </section>
 
@@ -150,6 +189,7 @@ footer a{color:var(--blue2);text-decoration:none}
           <div><label>Опыт в Facebook Ads</label>
             <select name="exp" required>
               <option value="">Выбери</option>
+              <option>Нет опыта</option>
               <option>1–2 года</option>
               <option>2–3 года</option>
               <option>3–5 лет</option>
@@ -166,54 +206,53 @@ footer a{color:var(--blue2);text-decoration:none}
             </select>
           </div>
         </div>
-        <div><label>Вертикали и гео, с которыми работал</label><input name="geo" placeholder="Например: гемблинг, Бангладеш, Марокко"></div>
-        <div><label>Коротко о себе / результаты</label><textarea name="about" placeholder="Что лил, какой профит, почему ушёл с прошлого места"></textarea></div>
+        <div id="geoBox"><label>Вертикали и гео, с которыми работал</label><input name="geo" placeholder="Например: гемблинг, нутра, крипта, адалт"></div>
+        <div id="aboutBox"><label>Коротко о себе / результаты</label><textarea name="about" placeholder="Что лил, какой профит, почему ушёл с прошлого места"></textarea></div>
         <button class="btn" type="submit" style="justify-content:center;margin-top:8px">Отправить заявку →</button>
-        <div class="ok" id="ok">Сообщение готово и скопировано. Нажми кнопку, откроется Telegram. Если текст не подставился, вставь его вручную.<br><a class="btn" id="go" href="https://t.me/all_si666" target="_blank" rel="noopener" style="margin-top:12px">Открыть Telegram →</a></div>
+        <a class="btn ghost" href="https://t.me/mediabuying01" target="_blank" rel="noopener" style="justify-content:center;margin-top:0">Или написать самому в Telegram</a>
+        <div class="ok" id="ok"></div>
       </form>
     </div>
   </section>
 
   <footer>
     <span>© Facebook Ads Media Buyer · набор в команду</span>
-    <a href="https://t.me/all_si666" target="_blank" rel="noopener">@all_si666</a>
+    <a href="https://t.me/mediabuying01" target="_blank" rel="noopener">@mediabuying01</a>
   </footer>
 </div>
 
 <script>
-// 1) Вставь сюда URL веб-приложения Google Apps Script (после развертывания)
+// Telegram-контакт, куда уходят заявки
 var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzPeC9gansf0WrjeI_OZBDE93_Ojv3lOLWWa1RB-imBz22BjDTy4IRQWESI40dibR4s/exec";
-// 2) Запасной вариант, если SCRIPT_URL пуст: заявка в личку
-var TG_USER = "all_si666";
-
+var TG_USER = "mediabuying01";
+var expSel = document.querySelector('select[name=exp]');
+expSel.addEventListener("change", function () {
+  var no = expSel.value === "Нет опыта";
+  ["geoBox", "aboutBox"].forEach(function (id) {
+    var b = document.getElementById(id);
+    b.style.display = no ? "none" : "";
+    if (no) b.querySelectorAll("input,textarea").forEach(function (i) { i.value = ""; });
+  });
+});
 document.getElementById("f").addEventListener("submit", function (e) {
   e.preventDefault();
   var form = e.target, btn = form.querySelector("button[type=submit]");
   var d = Object.fromEntries(new FormData(form).entries());
   var ok = document.getElementById("ok");
-
-  if (SCRIPT_URL) {
-    btn.disabled = true; btn.textContent = "Отправляю...";
-    fetch(SCRIPT_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(d) })
-      .then(function () {
-        form.reset();
-        btn.textContent = "Заявка отправлена ✓";
-        ok.innerHTML = "Заявка отправлена. Я свяжусь с тобой в Telegram.";
-        ok.style.display = "block";
-      })
-      .catch(function () {
-        btn.disabled = false; btn.textContent = "Отправить заявку →";
-        ok.innerHTML = "Не отправилось. Напиши в личку: <a href='https://t.me/" + TG_USER + "' style='color:#4f8bff'>@" + TG_USER + "</a>";
-        ok.style.display = "block";
-      });
-    return;
-  }
-
-  var msg = "🔥 Заявка: Facebook Ads Media Buyer\n\nИмя: " + d.name + "\nTelegram: " + d.tg + "\nОпыт: " + d.exp +
-    "\nБюджеты: " + d.budget + "\nВертикали/гео: " + (d.geo || "-") + "\nО себе: " + (d.about || "-");
-  try { navigator.clipboard.writeText(msg); } catch (_) {}
-  document.getElementById("go").href = "https://t.me/" + TG_USER + "?text=" + encodeURIComponent(msg);
-  ok.style.display = "block";
+  btn.disabled = true; btn.textContent = "Отправляю...";
+  fetch(SCRIPT_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(d) })
+    .then(function () {
+      form.reset();
+      ["geoBox", "aboutBox"].forEach(function (id) { document.getElementById(id).style.display = ""; });
+      btn.textContent = "Заявка отправлена ✓";
+      ok.innerHTML = "Заявка отправлена. Я свяжусь с тобой в Telegram.";
+      ok.style.display = "block";
+    })
+    .catch(function () {
+      btn.disabled = false; btn.textContent = "Отправить заявку →";
+      ok.innerHTML = "Не отправилось. Напиши в личку: <a href='https://t.me/" + TG_USER + "' style='color:#4f8bff'>@" + TG_USER + "</a>";
+      ok.style.display = "block";
+    });
 });
 </script>
 </body>
