@@ -95,8 +95,7 @@ footer{padding:24px 0 calc(40px + env(safe-area-inset-bottom))}
 }
 @media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:10px}.logo{order:-1;width:170px}.chips{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
 </style>
-
-  <!-- Meta Pixel Code -->
+<!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -240,6 +239,13 @@ src="https://www.facebook.com/tr?id=1605887741568317&ev=PageView&noscript=1"
 </div>
 
 <script>
+// Всегда открывать страницу сверху (без прыжка к форме)
+try { history.scrollRestoration = "manual"; } catch (_) {}
+if (location.hash) { try { history.replaceState(null, "", location.pathname + location.search); } catch (_) {} }
+function toTop() { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); }
+toTop();
+window.addEventListener("load", function () { toTop(); setTimeout(toTop, 80); setTimeout(toTop, 400); });
+window.addEventListener("pageshow", toTop);
 // Telegram-контакт, куда уходят заявки
 var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzPeC9gansf0WrjeI_OZBDE93_Ojv3lOLWWa1RB-imBz22BjDTy4IRQWESI40dibR4s/exec";
 var TG_USER = "mediabuying01";
